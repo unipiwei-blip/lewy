@@ -353,7 +353,13 @@ p { text-align: center; }
 .article-prose h3 { margin-top: 30px; font-size: 26px; line-height: 1.5; text-align: left; text-indent: 2em; color: var(--navy-900); }
 .article-prose h3:first-of-type { margin-top: 8px; }
 .article-prose p { text-align: left; text-indent: 2em; color: var(--ink); font-size: 16px; line-height: 2; margin-top: 14px; }
+.data-table { width: 100%; max-width: 900px; margin: 24px auto 10px; border-collapse: collapse; font-size: 14px; }
+.data-table th, .data-table td { border: 1px solid var(--line); padding: 12px 14px; text-align: center; color: var(--ink); line-height: 1.65; vertical-align: middle; }
+.data-table th { background: var(--navy-900); color: #fff; font-weight: 500; }
+.data-table tr:nth-child(even) td { background: #F5F8FC; }
 @media (max-width: 620px) {
   .article-prose h3 { font-size: 21px; }
+  .data-table { font-size: 12px; }
+  .data-table th, .data-table td { padding: 8px 6px; }
   .article-pager { flex-direction: column; text-align: center; }
 }
