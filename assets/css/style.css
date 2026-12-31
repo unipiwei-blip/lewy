@@ -363,3 +363,13 @@ p { text-align: center; }
   .data-table th, .data-table td { padding: 8px 6px; }
   .article-pager { flex-direction: column; text-align: center; }
 }
+
+/* ---------- 正文与各级小标题统一居左段前空两字符（无装饰线） ---------- */
+.prose h2, .prose h3, .prose h4,
+.article-prose h2, .article-prose h3, .article-prose h4,
+.prose p, .article-prose p {
+  text-align: left;
+  text-indent: 2em;
+  border-left: 0;
+  box-shadow: none;
+}
